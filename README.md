@@ -22,14 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-11-29**
+**2026-11-30**
 
 - **KEV catalogue:** 1,808 known exploited vulnerabilities (version 2026.11.27)
 - **New since last snapshot:** 0
 - **Known ransomware use:** 362
-- **EPSS model date:** 2026-11-29
+- **EPSS model date:** 2026-11-30
 
-[Full digest →](digests/2026-11-29.md) · [All digests](digests/)
+[Full digest →](digests/2026-11-30.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
