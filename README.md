@@ -22,21 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-02**
+**2026-12-03**
 
 - **KEV catalogue:** 1,810 known exploited vulnerabilities (version 2026.11.30)
-- **New since last snapshot:** 2
+- **New since last snapshot:** 0
 - **Known ransomware use:** 362
-- **EPSS model date:** 2026-12-01
+- **EPSS model date:** 2026-12-02
 
-**New since last snapshot**
-
-| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
-|---|---|---|---|---|---|---|
-| [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) | TYPO3 TYPO3 CMS | TYPO3 CMS Information Disclosure Vulnerability | 2026-11-30 | 2026-12-14 | Unknown | 1.1% |
-| [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) | Rejetto HTTP File Server (HFS) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability | 2026-11-30 | 2026-12-03 | Unknown | 6.0% |
-
-[Full digest →](digests/2026-12-02.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-03.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
