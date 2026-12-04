@@ -22,14 +22,20 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-03**
+**2026-12-04**
 
-- **KEV catalogue:** 1,810 known exploited vulnerabilities (version 2026.11.30)
-- **New since last snapshot:** 0
+- **KEV catalogue:** 1,811 known exploited vulnerabilities (version 2026.12.03)
+- **New since last snapshot:** 1
 - **Known ransomware use:** 362
-- **EPSS model date:** 2026-12-02
+- **EPSS model date:** 2026-12-04
 
-[Full digest →](digests/2026-12-03.md) · [All digests](digests/)
+**New since last snapshot**
+
+| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
+|---|---|---|---|---|---|---|
+| [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) | Acronis Acronis Backup | Acronis Acronis Backup Incorrect Authorization Vulnerability | 2026-12-03 | 2026-12-17 | Unknown | 1.8% |
+
+[Full digest →](digests/2026-12-04.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
