@@ -22,25 +22,23 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-10**
+**2026-12-11**
 
-- **KEV catalogue:** 1,821 known exploited vulnerabilities (version 2026.12.09)
-- **New since last snapshot:** 6
-- **Known ransomware use:** 363
-- **EPSS model date:** 2026-12-10
+- **KEV catalogue:** 1,825 known exploited vulnerabilities (version 2026.12.10)
+- **New since last snapshot:** 4
+- **Known ransomware use:** 364
+- **EPSS model date:** 2026-12-11
 
 **New since last snapshot**
 
 | CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
 |---|---|---|---|---|---|---|
-| [CVE-2026-23871](https://nvd.nist.gov/vuln/detail/CVE-2026-23871) | Meta Platforms WhatsApp | Meta Platforms WhatsApp Improper Input Validation Vulnerability | 2026-12-09 | 2026-12-23 | Unknown | 1.5% |
-| [CVE-2026-52910](https://nvd.nist.gov/vuln/detail/CVE-2026-52910) | Linux Kernel | Linux Kernel BPF Reuseport Race Condition Vulnerability | 2026-12-09 | 2026-12-12 | Unknown | 0.4% |
-| [CVE-2026-142748](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) | Microsoft .NET Framework | Microsoft .NET Framework Code Injection Vulnerability | 2026-12-09 | 2026-12-12 | Unknown | 99.1% |
-| [CVE-2026-145717](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) | F5 BIG-IP APM | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability | 2026-12-09 | 2026-12-12 | Unknown | 4.4% |
-| [CVE-2026-144435](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) | F5 AI Guardrails and Red Team | F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | 2026-12-09 | 2026-12-23 | Unknown | 2.5% |
-| … and 1 more | | | | | | |
+| [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | JetBrains TeamCity | JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | 2026-12-10 | 2026-12-13 | Unknown | 10.8% |
+| [CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | 2026-12-10 | 2026-12-13 | Unknown | 4.0% |
+| [CVE-2026-0342](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | Palo Alto Networks PAN-OS | Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | 2026-12-10 | 2026-12-24 | Unknown | 1.6% |
+| [CVE-2026-105519](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | Microsoft Windows | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | 2026-12-10 | 2026-12-13 | Unknown | 9.5% |
 
-[Full digest →](digests/2026-12-10.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-11.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
