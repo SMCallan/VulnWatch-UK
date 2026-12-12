@@ -1,15 +1,15 @@
 {
- "model_date": "2026-12-11",
+ "model_date": "2026-12-12",
  "cves": [
   {
    "cve": "CVE-2026-109619",
    "epss": 0.99999,
-   "percentile": 1.0
+   "percentile": 0.99999
   },
   {
    "cve": "CVE-2026-109618",
    "epss": 0.99999,
-   "percentile": 1.0
+   "percentile": 0.99999
   },
   {
    "cve": "CVE-2026-31431",
@@ -44,7 +44,7 @@
   {
    "cve": "CVE-2024-3400",
    "epss": 0.99999,
-   "percentile": 0.99999
+   "percentile": 1.0
   },
   {
    "cve": "CVE-2023-44487",
@@ -149,7 +149,7 @@
   {
    "cve": "CVE-2019-0708",
    "epss": 0.99999,
-   "percentile": 0.99999
+   "percentile": 1.0
   },
   {
    "cve": "CVE-2018-13379",
