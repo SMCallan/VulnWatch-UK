@@ -22,20 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-12**
+**2026-12-13**
 
 - **KEV catalogue:** 1,826 known exploited vulnerabilities (version 2026.12.11)
-- **New since last snapshot:** 1
+- **New since last snapshot:** 0
 - **Known ransomware use:** 364
-- **EPSS model date:** 2026-12-12
+- **EPSS model date:** 2026-12-13
 
-**New since last snapshot**
-
-| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
-|---|---|---|---|---|---|---|
-| [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | Vite Vite | Vite Improper Encoding or Escaping of Output Vulnerability | 2026-12-11 | 2026-12-14 | Unknown | 4.6% |
-
-[Full digest →](digests/2026-12-12.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-13.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
