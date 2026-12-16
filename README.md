@@ -24,10 +24,17 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 <!-- digest:start -->
 **2026-12-16**
 
-- **KEV catalogue:** 1,826 known exploited vulnerabilities (version 2026.12.11)
-- **New since last snapshot:** 0
-- **Known ransomware use:** 364
-- **EPSS model date:** 2026-12-15
+- **KEV catalogue:** 1,828 known exploited vulnerabilities (version 2026.12.15)
+- **New since last snapshot:** 2
+- **Known ransomware use:** 366
+- **EPSS model date:** 2026-12-16
+
+**New since last snapshot**
+
+| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
+|---|---|---|---|---|---|---|
+| [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | ONLYOFFICE Workspace | ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | 2026-12-15 | 2026-12-18 | Unknown | 26.5% |
+| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | Broadcom VMware vCenter Server | Broadcom VMware vCenter Server Improper Authentication Vulnerability | 2026-12-15 | 2026-12-18 | Unknown | 85.2% |
 
 [Full digest →](digests/2026-12-16.md) · [All digests](digests/)
 <!-- digest:end -->
