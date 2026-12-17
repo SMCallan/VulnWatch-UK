@@ -22,10 +22,10 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-16**
+**2026-12-17**
 
-- **KEV catalogue:** 1,828 known exploited vulnerabilities (version 2026.12.15)
-- **New since last snapshot:** 2
+- **KEV catalogue:** 1,850 known exploited vulnerabilities (version 2026.12.16)
+- **New since last snapshot:** 22
 - **Known ransomware use:** 366
 - **EPSS model date:** 2026-12-16
 
@@ -33,10 +33,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 
 | CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
 |---|---|---|---|---|---|---|
-| [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | ONLYOFFICE Workspace | ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | 2026-12-15 | 2026-12-18 | Unknown | 26.5% |
-| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | Broadcom VMware vCenter Server | Broadcom VMware vCenter Server Improper Authentication Vulnerability | 2026-12-15 | 2026-12-18 | Unknown | 85.2% |
+| [CVE-2022-32793](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 1.2% |
+| [CVE-2022-26771](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 1.1% |
+| [CVE-2024-3157](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | Google Chromium | Google Chromium Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-30 | Unknown | 0.9% |
+| [CVE-2026-120017](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform | SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 0.4% |
+| [CVE-2025-29927](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | Vercel Next.js | Vercel Next.js Improper Authorization Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 99.2% |
+| … and 17 more | | | | | | |
 
-[Full digest →](digests/2026-12-16.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-17.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
