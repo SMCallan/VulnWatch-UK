@@ -22,25 +22,22 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-17**
+**2026-12-18**
 
-- **KEV catalogue:** 1,850 known exploited vulnerabilities (version 2026.12.16)
-- **New since last snapshot:** 22
+- **KEV catalogue:** 1,853 known exploited vulnerabilities (version 2026.12.17)
+- **New since last snapshot:** 3
 - **Known ransomware use:** 366
-- **EPSS model date:** 2026-12-16
+- **EPSS model date:** 2026-12-17
 
 **New since last snapshot**
 
 | CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
 |---|---|---|---|---|---|---|
-| [CVE-2022-32793](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 1.2% |
-| [CVE-2022-26771](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 1.1% |
-| [CVE-2024-3157](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | Google Chromium | Google Chromium Out-of-Bounds Write Vulnerability | 2026-12-16 | 2026-12-30 | Unknown | 0.9% |
-| [CVE-2026-120017](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) | SAP NetWeaver AS ABAP and ABAP Platform | SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 0.4% |
-| [CVE-2025-29927](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | Vercel Next.js | Vercel Next.js Improper Authorization Vulnerability | 2026-12-16 | 2026-12-19 | Unknown | 99.2% |
-| … and 17 more | | | | | | |
+| [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection Vulnerability | 2026-12-17 | 2026-12-20 | Unknown | 1.1% |
+| [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal Core | Drupal Core Missing Authorization Vulnerability | 2026-12-17 | 2026-12-20 | Unknown | n/a |
+| [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability | 2026-12-17 | 2026-12-20 | Unknown | n/a |
 
-[Full digest →](digests/2026-12-17.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-18.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
