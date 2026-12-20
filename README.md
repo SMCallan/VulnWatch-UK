@@ -22,25 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-19**
+**2026-12-20**
 
 - **KEV catalogue:** 1,861 known exploited vulnerabilities (version 2026.12.18)
-- **New since last snapshot:** 10
+- **New since last snapshot:** 0
 - **Known ransomware use:** 366
-- **EPSS model date:** 2026-12-18
+- **EPSS model date:** 2026-12-19
 
-**New since last snapshot**
-
-| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
-|---|---|---|---|---|---|---|
-| [CVE-2026-152070](https://nvd.nist.gov/vuln/detail/CVE-2026-152070) | Acronis Acronis Backup | Acronis Backup Improper Authorization Vulnerability | 2026-12-18 | 2027-01-01 | Unknown | 0.1% |
-| [CVE-2026-152079](https://nvd.nist.gov/vuln/detail/CVE-2026-152079) | Acronis Acronis Backup | Acronis Backup OS Command Injection Vulnerability | 2026-12-18 | 2027-01-01 | Unknown | 0.8% |
-| [CVE-2026-146888](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability | 2026-12-18 | 2026-12-21 | Unknown | n/a |
-| [CVE-2026-146879](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | Mitel MiCollab | Mitel MiCollab Use of Hard-coded Credentials Vulnerability | 2026-12-18 | 2026-12-21 | Unknown | n/a |
-| [CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | Mitel MiCollab and MiVoice | Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability | 2026-12-18 | 2026-12-21 | Unknown | n/a |
-| … and 5 more | | | | | | |
-
-[Full digest →](digests/2026-12-19.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-20.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
