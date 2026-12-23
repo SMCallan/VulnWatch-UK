@@ -22,14 +22,21 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-22**
+**2026-12-23**
 
-- **KEV catalogue:** 1,861 known exploited vulnerabilities (version 2026.12.18)
-- **New since last snapshot:** 0
+- **KEV catalogue:** 1,863 known exploited vulnerabilities (version 2026.12.22)
+- **New since last snapshot:** 2
 - **Known ransomware use:** 366
-- **EPSS model date:** 2026-12-21
+- **EPSS model date:** 2026-12-22
 
-[Full digest →](digests/2026-12-22.md) · [All digests](digests/)
+**New since last snapshot**
+
+| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
+|---|---|---|---|---|---|---|
+| [CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | ServiceNow ServiceNow AI Platform | ServiceNow AI Platform Unsafe Reflection Vulnerability | 2026-12-22 | 2026-12-25 | Unknown | 1.6% |
+| [CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | Apple iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | 2026-12-22 | 2026-12-25 | Unknown | 0.4% |
+
+[Full digest →](digests/2026-12-23.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
