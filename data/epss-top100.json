@@ -1,5 +1,5 @@
 {
- "model_date": "2026-12-21",
+ "model_date": "2026-12-22",
  "cves": [
   {
    "cve": "CVE-2026-111497",
@@ -412,14 +412,9 @@
    "percentile": 0.99982
   },
   {
-   "cve": "CVE-2024-45195",
-   "epss": 0.99983,
-   "percentile": 0.99981
-  },
-  {
    "cve": "CVE-2024-24919",
    "epss": 0.99983,
-   "percentile": 0.99981
+   "percentile": 0.99982
   },
   {
    "cve": "CVE-2022-23134",
@@ -439,7 +434,7 @@
   {
    "cve": "CVE-2025-22457",
    "epss": 0.99981,
-   "percentile": 0.9998
+   "percentile": 0.99981
   },
   {
    "cve": "CVE-2025-0282",
@@ -449,7 +444,7 @@
   {
    "cve": "CVE-2024-1709",
    "epss": 0.9998,
-   "percentile": 0.99979
+   "percentile": 0.9998
   },
   {
    "cve": "CVE-2012-1459",
@@ -479,12 +474,12 @@
   {
    "cve": "CVE-2019-2725",
    "epss": 0.99978,
-   "percentile": 0.99978
+   "percentile": 0.99979
   },
   {
    "cve": "CVE-2012-0158",
    "epss": 0.99977,
-   "percentile": 0.99978
+   "percentile": 0.99979
   },
   {
    "cve": "CVE-2024-4879",
@@ -493,6 +488,11 @@
   },
   {
    "cve": "CVE-2025-31161",
+   "epss": 0.99975,
+   "percentile": 0.99978
+  },
+  {
+   "cve": "CVE-2024-45195",
    "epss": 0.99975,
    "percentile": 0.99978
   },
