@@ -22,23 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-24**
+**2026-12-25**
 
 - **KEV catalogue:** 1,867 known exploited vulnerabilities (version 2026.12.23)
-- **New since last snapshot:** 4
+- **New since last snapshot:** 0
 - **Known ransomware use:** 366
 - **EPSS model date:** 2026-12-23
 
-**New since last snapshot**
-
-| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
-|---|---|---|---|---|---|---|
-| [CVE-2026-156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | Quantum CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability | 2026-12-23 | 2026-12-26 | Unknown | 0.5% |
-| [CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | Quantum CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | 2026-12-23 | 2026-12-26 | Unknown | 0.8% |
-| [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Six Apart Movable Type | Six Apart Movable Type OS Command Injection Vulnerability | 2026-12-23 | 2026-12-26 | Unknown | 26.4% |
-| [CVE-2026-144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | Six Apart Movable Type | Six Apart Movable Type Observable Discrepancy Vulnerability | 2026-12-23 | 2026-12-26 | Unknown | 0.8% |
-
-[Full digest →](digests/2026-12-24.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-25.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
