@@ -22,14 +22,22 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-28**
+**2026-12-29**
 
-- **KEV catalogue:** 1,867 known exploited vulnerabilities (version 2026.12.23)
-- **New since last snapshot:** 0
+- **KEV catalogue:** 1,870 known exploited vulnerabilities (version 2026.12.28)
+- **New since last snapshot:** 3
 - **Known ransomware use:** 366
-- **EPSS model date:** 2026-12-28
+- **EPSS model date:** 2026-12-29
 
-[Full digest →](digests/2026-12-28.md) · [All digests](digests/)
+**New since last snapshot**
+
+| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
+|---|---|---|---|---|---|---|
+| [CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | SonicWall SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 2.7% |
+| [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | Six Apart Movable Type | Six Apart Movable Type Code Injection Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 8.8% |
+| [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 1.4% |
+
+[Full digest →](digests/2026-12-29.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
