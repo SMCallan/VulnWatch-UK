@@ -22,10 +22,10 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-29**
+**2026-12-30**
 
-- **KEV catalogue:** 1,870 known exploited vulnerabilities (version 2026.12.28)
-- **New since last snapshot:** 3
+- **KEV catalogue:** 1,874 known exploited vulnerabilities (version 2026.12.29)
+- **New since last snapshot:** 4
 - **Known ransomware use:** 366
 - **EPSS model date:** 2026-12-29
 
@@ -33,11 +33,12 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 
 | CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
 |---|---|---|---|---|---|---|
-| [CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | SonicWall SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 2.7% |
-| [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | Six Apart Movable Type | Six Apart Movable Type Code Injection Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 8.8% |
-| [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | 2026-12-28 | 2026-12-31 | Unknown | 1.4% |
+| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 3.0% |
+| [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 0.7% |
+| [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | GLPI Project / Teclib GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 69.9% |
+| [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | CAREL boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | n/a |
 
-[Full digest →](digests/2026-12-29.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-30.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
