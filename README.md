@@ -22,23 +22,25 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2026-12-30**
+**2026-12-31**
 
-- **KEV catalogue:** 1,874 known exploited vulnerabilities (version 2026.12.29)
-- **New since last snapshot:** 4
+- **KEV catalogue:** 1,882 known exploited vulnerabilities (version 2026.12.30)
+- **New since last snapshot:** 8
 - **Known ransomware use:** 366
-- **EPSS model date:** 2026-12-29
+- **EPSS model date:** 2026-12-31
 
 **New since last snapshot**
 
 | CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
 |---|---|---|---|---|---|---|
-| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 3.0% |
-| [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 0.7% |
-| [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | GLPI Project / Teclib GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | 69.9% |
-| [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | CAREL boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | 2026-12-29 | 2027-01-01 | Unknown | n/a |
+| [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | Trellix Trellix HX Console | Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-30 | 2027-01-02 | Unknown | 1.4% |
+| [CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | Broadcom VMware vCenter | Broadcom VMware vCenter OS Command Injection Vulnerability | 2026-12-30 | 2027-01-02 | Unknown | 2.2% |
+| [CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | Trellix Trellix HX Console | Trellix HX Console Server-Side Request Forgery Vulnerability | 2026-12-30 | 2027-01-02 | Unknown | 1.7% |
+| [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | Trellix Trellix HX Console | Trellix HX Console Authentication Bypass by Spoofing Vulnerability | 2026-12-30 | 2027-01-02 | Unknown | 1.3% |
+| [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | 2027-01-02 | Unknown | 1.7% |
+| … and 3 more | | | | | | |
 
-[Full digest →](digests/2026-12-30.md) · [All digests](digests/)
+[Full digest →](digests/2026-12-31.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
