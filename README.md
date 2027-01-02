@@ -22,20 +22,14 @@ Run it locally with `python3 scripts/snapshot.py` (writes files only) or `--comm
 ## Latest
 
 <!-- digest:start -->
-**2027-01-01**
+**2027-01-02**
 
 - **KEV catalogue:** 1,883 known exploited vulnerabilities (version 2026.12.31)
-- **New since last snapshot:** 1
+- **New since last snapshot:** 0
 - **Known ransomware use:** 366
 - **EPSS model date:** 2027-01-01
 
-**New since last snapshot**
-
-| CVE | Vendor / product | Vulnerability | Added | Due | Ransomware | EPSS |
-|---|---|---|---|---|---|---|
-| [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions HaloPSA | Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-31 | 2027-01-03 | Unknown | 8.5% |
-
-[Full digest →](digests/2027-01-01.md) · [All digests](digests/)
+[Full digest →](digests/2027-01-02.md) · [All digests](digests/)
 <!-- digest:end -->
 
 ---
